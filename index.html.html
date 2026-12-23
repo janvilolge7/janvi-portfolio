@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>janvi Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            scroll-behavior: smooth;
+        }
+
+        
+
+        .navbar {
+            padding: 18px;
+            background-color: #101828 !important;
+        }
+
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: bold;
+            color: #64d8cb !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #64d8cb !important;
+        }
+
+        
+
+        .banner {
+            background: linear-gradient(135deg, #101828, #263c55, #087e83);
+            min-height: 650px;
+            color: white;
+        }
+
+        .banner-content {
+            text-align: center;
+            padding-top: 180px;
+        }
+
+        .banner-content h1 {
+            font-size: 60px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .banner-content h1 span {
+            color: #64d8cb;
+        }
+
+        .banner-content h3 {
+            color: #d0e8e7;
+        }
+
+        .banner-content p {
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        .banner-content .btn {
+            padding: 13px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            background-color: #64d8cb;
+            border: none;
+            color: #101828;
+        }
+
+        .banner-content .btn:hover {
+            background-color: white;
+            transform: scale(1.05);
+        }
+
+        
+
+        section {
+            padding: 75px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 45px;
+            color: #101828;
+        }
+
+        .section-title span {
+            color: #087e83;
+        }
+
+        
+
+        .about-box {
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            line-height: 1.9;
+        }
+
+        
+
+        .skill-card {
+            border: none;
+            border-radius: 15px;
+            padding: 15px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+        }
+
+        .skill-card h4 {
+            color: #087e83;
+            font-weight: bold;
+        }
+
+        .skill-card p {
+            color: #555;
+        }
+
+        
+        .project-card {
+            border: none;
+            border-left: 5px solid #087e83;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 7px 20px rgba(0,0,0,0.15);
+        }
+
+        .project-card h4 {
+            font-weight: bold;
+            color: #101828;
+        }
+
+        .project-card .btn {
+            background-color: #087e83;
+            border: none;
+            border-radius: 20px;
+            padding: 8px 22px;
+        }
+
+        .project-card .btn:hover {
+            background-color: #101828;
+        }
+
+        
+
+        .resume-box {
+            background-color: #e5f5f3;
+            padding: 45px;
+            border-radius: 15px;
+        }
+
+        .resume-box .btn {
+            background-color: #087e83;
+            border: none;
+            padding: 13px 30px;
+            border-radius: 30px;
+        }
+
+        
+        .contact-box {
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .contact-box h4 {
+            color: #087e83;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .contact-box p {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        .contact-box .btn {
+            background-color: #087e83;
+            border: none;
+            border-radius: 25px;
+            padding: 10px 25px;
+        }
+
+        
+
+        footer {
+            background-color: #101828;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #64d8cb;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    
+    <div class="banner" id="home">
+
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+            <div class="container">
+
+                <a class="navbar-brand" href="#home">Janvi</a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#resume">Resume</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+    
+
+        <div class="banner-content">
+
+            <h1>Hello, I'm <span>janvi</span></h1>
+
+            <h3>AI&DS Engineering Student</h3>
+
+            <p>Learning | Creating | Exploring Technology</p>
+
+            <a href="#about" class="btn btn-lg mt-4">
+                Know More
+            </a>
+
+        </div>
+
+    </div>
+
+    
+    <section id="about">
+
+        <div class="container">
+
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-9">
+
+                    <div class="about-box text-center">
+
+                        <p class="fs-5">
+                            Hello! I'm janvi lolge a AI&DS Engineering student.
+
+                            I am passionate about programming, web development
+                            and exploring new technologies.
+
+                            I enjoy learning new skills, solving problems
+                            and building creative projects.
+
+                            My goal is to improve my technical knowledge
+                            and become a successful software developer.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+
+    <section id="skills" class="bg-white">
+
+        <div class="container">
+
+            <h2 class="section-title">My <span>Skills</span></h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-3">
+
+                    <div class="card skill-card h-100 text-center">
+
+                        <div class="card-body">
+
+                            <h4>HTML</h4>
+
+                            <p>Creating the structure of webpages.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card skill-card h-100 text-center">
+
+                        <div class="card-body">
+
+                            <h4>CSS</h4>
+
+                            <p>Styling and designing beautiful webpages.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card skill-card h-100 text-center">
+
+                        <div class="card-body">
+
+                            <h4>Python</h4>
+
+                            <p>Writing programs and solving problems.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card skill-card h-100 text-center">
+
+                        <div class="card-body">
+
+                            <h4>Java</h4>
+
+                            <p>Learning object-oriented programming.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+   
+
+    <section id="projects">
+
+        <div class="container">
+
+            <h2 class="section-title">My <span>Projects</span></h2>
+
+            <div class="card project-card">
+
+                <div class="card-body p-4">
+
+                    <h4 class="card-title">01. Portfolio Website</h4>
+
+                    <p class="card-text">
+                        A personal portfolio website created using HTML,
+                        CSS and Bootstrap to showcase my skills and projects.
+                    </p>
+
+                    <a href="#" class="btn btn-primary">View Project</a>
+
+                </div>
+
+            </div>
+
+            <div class="card project-card">
+
+                <div class="card-body p-4">
+
+                    <h4 class="card-title">02. Student Management System</h4>
+
+                    <p class="card-text">
+                        A project designed to manage student details,
+                        records and academic information.
+                    </p>
+
+                    <a href="#" class="btn btn-primary">View Project</a>
+
+                </div>
+
+            </div>
+
+            <div class="card project-card">
+
+                <div class="card-body p-4">
+
+                    <h4 class="card-title">03. Calculator</h4>
+
+                    <p class="card-text">
+                        A simple calculator application that performs
+                        basic mathematical operations.
+                    </p>
+
+                    <a href="#" class="btn btn-primary">View Project</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+   
+    
+
+    <section id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title">Contact <span>Me</span></h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-7">
+
+                    <div class="contact-box text-center">
+
+                        <h4>Let's Connect!</h4>
+
+                        <p>Email: lolgejanvi34gmail.com</p>
+
+                        <p>Phone: +91 00000 00000</p>
+
+                        <a href="mailto:janvi@example.com"
+                            class="btn btn-primary">
+
+                            Send Email
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
